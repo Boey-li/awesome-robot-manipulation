@@ -22,6 +22,7 @@ A (self-learning :P) list of awesome learning-based robotic manipulation resourc
 - [Diffusion Literatures for Robitics](https://github.com/mbreuss/diffusion-literature-for-robotics). 
 - [LLM for Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics). 
 - [NeRF for Robotics](https://github.com/zubair-irshad/Awesome-Implicit-NeRF-Robotics).
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai).
 
 ## Survey
 
